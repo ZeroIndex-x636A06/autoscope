@@ -30,7 +30,7 @@ Gamescope is excellent, but it requires you to manually specify `-w`, `-h`, `-W`
    ```
 2. Clone the repository:
    ```bash
-   git clone https://github.com/calebjarrell2006/autoscope.git
+   git clone https://github.com/ZeroIndex-x636A06/autoscope.git
    ```
 3. Change directory to autoscope install folder.
    ```bash
@@ -79,7 +79,7 @@ autoscope -r 60 -- %command%
    
    Clone the repository:
    ```bash
-   git clone https://github.com/calebjarrell2006/autoscope.git
+   git clone https://github.com/ZeroIndex-x636A06/autoscope.git
    ```
 4. Make the un-install script executable and run it.
    ```bash
